@@ -1,0 +1,107 @@
+[
+  {
+    "id": "FIN001",
+    "category": "spring_week",
+    "title": "JPMorgan Spring Insights",
+    "content": "An introductory programme for students expecting to enter full-time employment in approximately two years. Activities include networking, workshops and business exploration.",
+    "source": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/spring-insights"
+  },
+  {
+    "id": "FIN002",
+    "category": "spring_week",
+    "title": "JPMorgan Advise and Invest 2027",
+    "content": "A London-based insight programme in Asset and Wealth Management targeting students graduating in 2029. The programme explores client advisory and investment research. The advertised application deadline was 1 November 2026.",
+    "source": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795419"
+  },
+  {
+    "id": "FIN003",
+    "category": "spring_week",
+    "title": "Morgan Stanley Glasgow Spring Insight 2027",
+    "content": "An in-person event for first-year and second-year university students exploring finance, risk management, internal audit, legal and compliance careers.",
+    "source": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22388-2027-Spring-Insight-Careers-Across-Finance-Risk-Business-Services-Glasgow/en-GB"
+  },
+  {
+    "id": "FIN004",
+    "category": "spring_week",
+    "title": "Houlihan Lokey Spring Insight 2027",
+    "content": "The ICAS Foundation lists a London corporate finance insight opportunity at Houlihan Lokey. Students should confirm current availability and eligibility directly with the employer.",
+    "source": "https://www.icasfoundation.org.uk/about-us/current-students/insight-opportunities-spring-2027"
+  },
+  {
+    "id": "FIN005",
+    "category": "spring_week",
+    "title": "Goldman Sachs Spring Insight 2027",
+    "content": "The ICAS Foundation identifies Goldman Sachs insight opportunities in London and Birmingham. Applicants should consult the employer for current programme details.",
+    "source": "https://www.icasfoundation.org.uk/about-us/current-students/insight-opportunities-spring-2027"
+  },
+  {
+    "id": "VISA001",
+    "category": "international_student",
+    "title": "Student Visa Working Hours",
+    "content": "Eligible full-time degree-level students at qualifying institutions can generally work up to 20 hours weekly during academic terms and full-time during vacations. Individual visa conditions must be checked.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+  },
+  {
+    "id": "VISA002",
+    "category": "international_student",
+    "title": "Student Visa Work Restrictions",
+    "content": "Student immigration permission generally restricts self-employment and permanent full-time positions, subject to specified exceptions.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+  },
+  {
+    "id": "VISA003",
+    "category": "international_student",
+    "title": "Graduate Visa Duration",
+    "content": "For eligible non-doctoral graduates, the Graduate visa lasts two years for applications submitted before January 2027 and 18 months for applications from January 2027. Doctoral graduates receive three years.",
+    "source": "https://www.gov.uk/graduate-visa"
+  },
+  {
+    "id": "VISA004",
+    "category": "international_student",
+    "title": "Graduate Visa Eligibility",
+    "content": "Applicants must meet the Graduate route requirements, hold qualifying Student immigration permission and have successfully completed an eligible UK course. The university must notify the Home Office of completion.",
+    "source": "https://www.gov.uk/graduate-visa"
+  },
+  {
+    "id": "VISA005",
+    "category": "international_student",
+    "title": "Graduate Route Sponsorship",
+    "content": "The Graduate immigration route does not require employer sponsorship. Students should distinguish temporary work permission from potential future sponsorship requirements.",
+    "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-graduate"
+  },
+  {
+    "id": "APP001",
+    "category": "application_guidance",
+    "title": "Tailoring a Finance CV",
+    "content": "Adapt your CV to each opportunity. Highlight relevant academic achievements, analytical skills, leadership and measurable project outcomes. Avoid unsupported claims.",
+    "source": "AI-generated general career guidance"
+  },
+  {
+    "id": "APP002",
+    "category": "application_guidance",
+    "title": "Checking Internship Eligibility",
+    "content": "Before applying, verify graduation year, degree requirements, programme dates, location and right-to-work conditions using the official vacancy description.",
+    "source": "AI-generated general career guidance"
+  },
+  {
+    "id": "APP003",
+    "category": "application_guidance",
+    "title": "Application Tracking",
+    "content": "Maintain a spreadsheet containing employer name, programme, deadline, eligibility requirements, application status and next steps.",
+    "source": "AI-generated general career guidance"
+  },
+  {
+    "id": "INT001",
+    "category": "interview_preparation",
+    "title": "STAR Interview Technique",
+    "content": "Structure behavioural interview answers using Situation, Task, Action and Result. Explain your individual contribution and the outcome of your actions.",
+    "source": "AI-generated general career guidance"
+  },
+  {
+    "id": "INT002",
+    "category": "interview_preparation",
+    "title": "Commercial Awareness",
+    "content": "Prepare for finance interviews by researching recent business developments, understanding their financial implications and forming a reasoned opinion.",
+    "source": "AI-generated general career guidance"
+  }
+]
